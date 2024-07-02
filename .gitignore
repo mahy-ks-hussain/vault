@@ -3,5 +3,6 @@
 #.obsidian/plugins
 #.obsidian/appearance
 .obsidian/
+.space/
 .trash/
 .DS_Store
