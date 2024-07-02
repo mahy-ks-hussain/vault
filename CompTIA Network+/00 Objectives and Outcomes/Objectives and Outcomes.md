@@ -1,0 +1,20 @@
+- Compare OSI model network functions
+- Deploy ethernet cabling
+- Deploy ethernet switching
+- Troubleshoot ethernet networks
+- Explain IPv4 addressing
+- Support IPv4 and IPv6 networks
+- Configure and troubleshoot routers
+- Explain network topologies and types
+- Explain transport layer protocols
+- Explain network service
+- Explain network applications
+- Ensure network availability
+- Explain common security concepts
+- Support and troubleshoot secure networks
+- Support and troubleshoot wireless networks
+- Compare WAN links and remote access methods
+- Explain organizational and physical security concepts
+- Explain disaster recovery and high availability concepts
+- Apply network hardening techniques
+- Summarize cloud and datacenter architecture
