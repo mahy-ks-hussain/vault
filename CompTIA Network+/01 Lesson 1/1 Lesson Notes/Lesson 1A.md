@@ -1,4 +1,4 @@
-# Comparing OSI Model Network Functions
+# OSI Model Layers
 
 ## What is a Network?
 

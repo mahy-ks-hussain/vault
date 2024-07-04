@@ -1,4 +1,4 @@
-# Configure SOHO Networks
+# SOHO Networks
 
 ## SOHO Routers
 
@@ -83,7 +83,19 @@ There are 2 major organizations that create common protocols for the Internet:
 > - Internet/Network: OSI 3
 > - Transport: OSI 4
 > - Application: OSI 4, 5, and 6
-> ![[OSIvsInternet.png]]
+> - ![[OSIvsTCPIPModel.png]]
+
+> [!info]
+> 
+> | **Layer**        | **Protocols (non-exhaustive)**                                             |
+> |:---------------- |:-------------------------------------------------------------------------- |
+> | 7 - Application  | DHCP, DNS, HTTP/HTTPS, IMAP, IRC, LDAP, MQTT, NTP, POP, SMTP, SNMP, Telnet |
+> | 6 - Presentation | ASCII, GIF, JPEG, MPEG, PNG                                                |
+> | 5 - Session      | NetBIOS, PAP, PPTP, RPC, TCP, SMPP, SCP, SOCKS                             |
+> | 4 - Transport    | DCCP, FCP, MPTCP, SCTP, SPX, SST, TCP, UDP                                 |
+> | 3 - Network      | EIGRP, ICMP, IGMP, IPsec, IPv4/IPv6, IPX, OSPF, PIM, RIP                   |
+> | 2 - Data Link    | ATM, CDP, CAN, Frame Relay, HDLC, LLDP, MPLS, PPP, SLIP, SMLT, STP         |
+> | 1 - Physical     | Bluetooth, DSL, Ethernet, 5G/LTE, IEEE 802.11 (Wi-Fi), USB                 |
 
 ***
 

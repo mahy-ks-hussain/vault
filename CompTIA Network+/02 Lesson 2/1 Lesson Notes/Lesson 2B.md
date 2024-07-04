@@ -24,7 +24,7 @@ In a twisted pair, insulated wires with the same signal but opposite polarities 
 	- Foil outer shield (F/FTP)
 	- Foil shielded pairs without outer shield (U/FTP)
 
-Older STP cabling must be grounded manually, but newer F/UTP and S/FTP incorporate grounding in each element.
+Older STP cabling must be grounded manually (more difficult to install), but newer F/UTP and S/FTP incorporate grounding in each element.
 
 > [!warning]
 > Screened/shielded cables should only be used with screen/shielded connectors, and should not be mixed with unscreened/unshielded components.
@@ -34,7 +34,7 @@ Older STP cabling must be grounded manually, but newer F/UTP and S/FTP incorpora
 → created by ANSI/TIA/EIA[^1] and ISO/IEC for twisted pairs
 
 ![[CatStandards.png]]
-
+![[CatCableHistory.png]]
 > [!info]
 > - Gigabit Ethernet uses all four pairs for transmission, unlike Ethernet/Fast Ethernet, which means it is more susceptible to crosstalk.
 > - Connectors, patch panels, and wall plates must also be rated for the specific category.

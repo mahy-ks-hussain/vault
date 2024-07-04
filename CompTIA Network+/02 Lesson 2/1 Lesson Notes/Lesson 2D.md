@@ -1,4 +1,4 @@
-# Deploy Ethernet Cabling
+# Ethernet Cabling
 
 ## Structured Cabling System
 
@@ -58,7 +58,7 @@ IDC formats include:
 	- For 110:
 		- Four position blocks for 4-pair data cabling
 		- Five position blocks for 25-pair telephony cabling
-- *Cable crimper* - fixes plug to cable
+- *Cable crimper* - fixes plug to cable (patch cord)
 	- Specific to type of connector and cable
 	- Can be modular to support various RJ-type plugs
 	- The ends of wire pairs must be untwisted just enough (no more than 1 cm for Cat 6) to placed, in the correct configuration (T568A or T568B), into the connector die
@@ -97,3 +97,19 @@ IDC formats include:
 
 ## Wavelength Division Multiplexing
 
+→ using a single fiber strand to transmit and/or receive more than one channel at a time
+
+- *Bidirectional Wavelength Division Multiplexing (BiDi)* - send and receive on the same strand
+	- uses shifted wavelengths for Tx and Rx signals (e.g. 1310 nm for Tx and 1490 nm for Rx)
+	- Transceivers must be installed in opposite pairs for each channel
+	- Links documented in Ethernet standard 1000BASE-BX and 10GBASE-BX
+- *Coarse/Dense Wavelength Division Multiplexing*
+	- Two types:
+		- *Coarse Wavelength Division Multiplexing (CWDM)* - up to 16 wavelengths typically for 4-8 bidirectional channels on a single strand
+		- *Dense Wavelength Division Multiplexing (DWDM)* - can support 20/40/80/160 channels, but requires smaller spacing between channels and more precise (expensive) lasers
+	- Both support 1/10/40 G Ethernet links
+	- Transceivers must also be installed in opposite pairs for each channel
+
+In point-to-point WDM topology, transceivers on each end are connected to multiplexer/demultiplexer (mux/demux). 
+
+In ring topology, optical add/drop multiplexers (OADM) can insert or remove signals for a given wavelength.

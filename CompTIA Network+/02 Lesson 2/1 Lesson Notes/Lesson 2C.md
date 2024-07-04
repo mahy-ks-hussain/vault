@@ -61,7 +61,7 @@ Patch cables have identical or different connectors, but must maintain the corre
 
 - *Physical Contact (PC)* - connector and fiber tip are curved to fit together and reduce reflection interference (return loss)
 - *UltraPhysical Contact (UPC)* - higher standard than PC
-- *Angled Physical Contact (APC)* - angled finish, not compatible with PC or UPC
+- *Angled Physical Contact (APC)* - higher than UPC, angled finish, not compatible with PC or UPC
 	- Usually used for analog signals such as CATV (Cable Access TV), long distance transmissions, PON (Passive Optical Networks) for fiber multiple subscriber networks (FTTx)
 	- Often not supported by patch panels/transceivers/switch ports designed for Ethernet
 
