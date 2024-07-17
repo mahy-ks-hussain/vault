@@ -24,6 +24,10 @@ Hubs are not configurable; they only need to be connected to power and then conn
 
 → operates at OSI Layer 2 to connect separate physical network segments; this allows segments to be part of the same logical network while having separate collision domains, which improves network efficiency.
 
-![[BridgeDomains.png|500]]
+![[BridgeDomains.png]]
 
-Each hub is a shared access media area. The nodes on the hubs share the available bandwidth for each domain since only one node in an area can communicate at a time. The bridge keeps these segments separate, so the domains are not slowed down by each other. The bridge allows domains to communicate using traffic forwarding, creating a single logical network (*Layer 2 Broadcast domain*, where all nodes receive the same broadcast). The bridge creates a MAC address table in memory to keep track of ports. This table is initially empty and then populated when segments are connected;
+Each hub is a shared access media area. The nodes on the hubs share the available bandwidth for each domain since only one node in an area can communicate at a time. The bridge keeps these segments separate, so the domains are not slowed down by each other. The bridge allows domains to communicate using traffic forwarding, creating a single logical network (*Layer 2 Broadcast domain*, where all nodes receive the same broadcast). The bridge creates a MAC address table in memory to keep track of ports. This table is initially empty and then populated when segments are connected, and entries are regularly refreshed/flushed to keep the information up to date. If an address doesn’t exist or the frame is broadcast/multicast, then the frame will flooded to all segments except the source (like a hub).
+
+![[CollisionDomains.png]]
+
+
