@@ -1,4 +1,4 @@
-# Fiber Optic Cabling
+# Fiber Optic Cabling Types
 
 Fiber optic cabling uses infrared light pulses that are not susceptible to interference/interference/attenuation. It can also support higher bandwidth and longer distances.
 

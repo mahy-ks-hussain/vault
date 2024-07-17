@@ -1,6 +1,6 @@
-# Ethernet
+# Ethernet Standards
 
-→ most prevalent wired LAN product due to easy installation and upgrades, and is used by both large and small networks for all levels of services.
+Ethernet is the most prevalent wired LAN product due to easy installation and upgrades, and is used by both large and small networks for all levels of services.
 
 ## Network Data Transmission
 

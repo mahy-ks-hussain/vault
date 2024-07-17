@@ -26,8 +26,12 @@ Hubs are not configurable; they only need to be connected to power and then conn
 
 ![[BridgeDomains.png]]
 
-Each hub is a shared access media area. The nodes on the hubs share the available bandwidth for each domain since only one node in an area can communicate at a time. The bridge keeps these segments separate, so the domains are not slowed down by each other. The bridge allows domains to communicate using traffic forwarding, creating a single logical network (*Layer 2 Broadcast domain*, where all nodes receive the same broadcast). The bridge creates a MAC address table in memory to keep track of ports. This table is initially empty and then populated when segments are connected, and entries are regularly refreshed/flushed to keep the information up to date. If an address doesn’t exist or the frame is broadcast/multicast, then the frame will flooded to all segments except the source (like a hub).
+Each hub is a shared access media area. The nodes on the hubs share the available bandwidth for each domain since only one node in an area can communicate at a time. The bridge keeps these segments separate, so the domains are not slowed down by each other. The bridge allows domains to communicate using traffic forwarding, creating a single logical network (*Layer 2 Broadcast domain*, where all nodes receive the same broadcast). The bridge creates a MAC address table in memory to keep track of ports. This table is initially empty and then populated when segments are connected, and entries are regularly refreshed/flushed to keep the information up to date. If an address doesn't exist or the frame is broadcast/multicast, then the frame will flooded to all segments except the source (like a hub).
 
 ![[CollisionDomains.png]]
 
+## Layer 2 Switches
 
+Switches can replace hubs and bridges, which is needed for GbE. Switches are more granular and support more ports than bridges; each switch has its own collision domain, establishing point-to-point linkage between two nodes (*microsegmentation*). However, collisions can occur in half-duplex mode only if a legacy network card or hub is attached; this collision will only affect that microsegment and not the entire network. Traffic on all switch ports is in the same broadcast domain unless using VLANs.
+
+![[SwitchOperations.png]]
