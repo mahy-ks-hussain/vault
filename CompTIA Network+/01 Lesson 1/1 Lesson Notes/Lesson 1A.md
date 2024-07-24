@@ -16,7 +16,7 @@
 > [!info]
 > Mnemonic to remember the 7 OSI layers: All People Seem To Need Data Processing
 
-### Data Encapsulation and Decapsulation
+### Data Encapsulation & Decapsulation
 
 Network protocols define a set of rules for exchanging data (*payloads*) in a structured format, and have:
 

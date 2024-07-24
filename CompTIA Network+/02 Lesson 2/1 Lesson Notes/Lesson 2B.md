@@ -34,7 +34,9 @@ Older STP cabling must be grounded manually (more difficult to install), but new
 → created by ANSI/TIA/EIA[^1] and ISO/IEC for twisted pairs
 
 ![[CatStandards.png]]
+
 ![[CatCableHistory.png]]
+
 > [!info]
 > - Gigabit Ethernet uses all four pairs for transmission, unlike Ethernet/Fast Ethernet, which means it is more susceptible to crosstalk.
 > - Connectors, patch panels, and wall plates must also be rated for the specific category.
@@ -99,7 +101,7 @@ In T568B (most widely used):
 > [!info]
 > Cat 7 and 8 are very noise-sensitive, so the secondary wire in each pair is solid white instead, since colors reduce insulation effectiveness.
 
-## Coaxial & Twinaxial Cables and Connectors
+## Coaxial & Twinaxial Cables & Connectors
 
 → made of two conductors on the same axis. The core conductor is made of solid or stranded copper wire and is enclosed by dielectric plastic insulation. Wire mesh (second conductor), surrounds the insulation and both shields from EMI and acts as ground. Tougher plastic sheaths the cable.
 

@@ -51,7 +51,7 @@ Every media type supports a specific frequency (i.e. *media bandwidth*) range. H
 > - Baseband signal
 > - Twisted pair copper cabling
 
-## Media Access Control and Collision Domains
+## Media Access Control & Collision Domains
 
 *Media Access Control (MAC)* determines how and when nodes can communicate on shared media and how problems are resolved.
 
