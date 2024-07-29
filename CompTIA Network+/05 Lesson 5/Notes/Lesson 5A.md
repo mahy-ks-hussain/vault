@@ -1,4 +1,4 @@
-# IPv4 Addressing
+# IPv4 Addressing Schemes
 
 Transmission Control Protocol/Internet Protocol (TCP/IP) has IPv4 and IPv6. The former is much more widely adopted, while the latter has a much larger address space and different configurations for clients.
 

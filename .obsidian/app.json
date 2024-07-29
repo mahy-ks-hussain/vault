@@ -4,5 +4,6 @@
   "useMarkdownLinks": false,
   "livePreview": false,
   "newFileLocation": "current",
-  "attachmentFolderPath": "./"
+  "attachmentFolderPath": "./",
+  "readableLineLength": true
 }
