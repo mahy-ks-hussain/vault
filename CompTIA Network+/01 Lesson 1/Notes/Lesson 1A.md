@@ -14,7 +14,7 @@
 ![[OSILayers.png]]
 
 > [!info]
-> Mnemonic to remember the 7 OSI layers: All People Seem To Need Data Processing
+> Mnemonic to remember the 7 OSI layers:c
 
 ### Data Encapsulation & Decapsulation
 
