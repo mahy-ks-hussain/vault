@@ -52,4 +52,46 @@ If a client cannot get an IP address (static or with DHCP (Dynamic Host Configur
 
 ### Loopback Addresses
 
-The range of `127.0.0.0` to `127.255.255.255` 
+The range of `127.0.0.0` to `127.255.255.255` within Class A are used as *loopback addresses* to check that TCP/IP is correctly set up on the local host. It does not need need a physical interface, and packets sent are processed by the host's TCP/IP stack and not the network adapter.
+
+The default is typically `127.0.0.1` and hosts/routers can have more than one. The loopback can be any address in the range but must be unique on the network. A host will process packets addressed to loopbacks regardless of which interface it was received on.
+
+### Other
+
+- `0.0.0.0/8` - used when a specific address is unknown, typically as a source for a client seeking a DHCP lease
+- `255.255.255.255` - broadcasting to local network when local network address is unknown
+- `100.64.0.0/10`, `192.0.0.0/24`, `192.88.99.0/24`, `198.18.0.0/15` - used for special purposes
+- `192.0.2.0/24`, `198.51.100.0/24`, `203.0.113.0/24` - used in documentation and examples
+
+## IPv4 Address Scheme Design
+
+The factors that must be considered are:
+
+- Number of IP networks/subnetworks
+- Number of hosts per subnet
+- Network ID must be in a valid public/private range
+- IDs cannot be all 1s in binary (reserved for broadcasts)
+- IDs cannot be all 0s in binary (reserved for this network)
+- Each ID must be unique on network/subnet
+- Each ID must be unique on the Internet, if using public, or unique internally (if using private)
+
+Each power of 2 is double the previous one.
+
+- 2 → 4
+- 3 → 8
+- 4 → 16
+- 5 → 32
+- 6 → 64
+- 7 → 128
+- 8 → 256
+
+Decimal values for the numbers of bits set 1 in an octet within a mask:
+
+- 1 → 128
+- 2 → 192
+- 3 → 224
+- 4 → 240
+- 5 → 248
+- 6 → 252
+- 7 → 254
+- 8 → 255
