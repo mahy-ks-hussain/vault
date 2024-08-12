@@ -94,7 +94,7 @@ There are 2 major organizations that create common protocols for the Internet:
 > | 5 - Session      | NetBIOS, PAP, PPTP, RPC, TCP, SMPP, SCP, SOCKS                             |
 > | 4 - Transport    | DCCP, FCP, MPTCP, SCTP, SPX, SST, TCP, UDP                                 |
 > | 3 - Network      | EIGRP, ICMP, IGMP, IPsec, IPv4/IPv6, IPX, OSPF, PIM, RIP                   |
-> | 2 - Data Link    | ATM, CDP, CAN, Frame Relay, HDLC, LLDP, MPLS, PPP, SLIP, SMLT, STP         |
+> | 2 - Data Link    | ATM, CDP, CAN, Frame Relay, HDLC, LLDP, MPLS, PPP, SLIP, SMLT, STP, ARP         |
 > | 1 - Physical     | Bluetooth, DSL, Ethernet, 5G/LTE, IEEE 802.11 (Wi-Fi), USB                 |
 
 ***

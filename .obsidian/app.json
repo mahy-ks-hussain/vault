@@ -5,5 +5,5 @@
   "livePreview": false,
   "newFileLocation": "current",
   "attachmentFolderPath": "./",
-  "readableLineLength": true
+  "readableLineLength": false
 }

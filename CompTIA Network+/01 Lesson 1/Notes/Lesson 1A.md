@@ -14,7 +14,7 @@
 ![[OSILayers.png]]
 
 > [!info]
-> Mnemonic to remember the 7 OSI layers:c
+> Mnemonic to remember the 7 OSI layers: Please Do Not Tell Sale People Anything!
 
 ### Data Encapsulation & Decapsulation
 

@@ -112,9 +112,9 @@ Coax cables are categorized by the Radio Grade (RG) standard representing the co
 - RG-6 is 18 AWG with 75 ohm impedance and used for Cable Access TV (CATV) and broadband cable modems
 - Usually terminated by F-type connectors that are secured by screwing into place
 
-![[FTypeConnector.png]]
+![[FTypeConnector.png|700]]
 
-Twinaxial cables have two inner conductors and are used for datacenter 10GbE (unofficially 10GBASE-CR) and 40 GbE (40GBASE-CR4), for 5m of passive cable and 10m for active cable
+Twinaxial cables have two inner conductors and are used for datacenter10GbE (unofficially 10GBASE-CR) and 40 GbE (40GBASE-CR4), for 5m of passive cable and 10m for active cable
 
 - Both types are terminated with SFP+ Direct Attach Copper (DAC) and QSFP+ DAC transceivers
 

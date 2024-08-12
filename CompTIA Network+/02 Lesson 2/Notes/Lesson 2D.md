@@ -50,7 +50,7 @@ IDC formats include:
 
 ## Termination Tools
 
-- *Puchdown tool* - fixes conductors on a cable into an IDC
+- *Punchdown tool* - fixes conductors on a cable into an IDC
 	- Different IDC formats require different blades
 	- Tools typically have replaceable blades
 	- Blades are double-sided; one side for pushing wire into terminal while other side cuts excess
@@ -85,7 +85,7 @@ IDC formats include:
 
 - Transceivers were originally based on bulky GBIC (Gigabit Interface Converter) with SC ports for Gigabit Ethernet and are now mostly replaced by mini-GBIC/*Small Form Factor Pluggable (SFP)*
 	- *SFP/SFP+* - uses LC connectors, can be used for duplex 1 Gbps (SFP+ supports 10 GbE)
-		- Has different modules (e.g. 10GBASE-SR, 10GBASE-LR)
+		- Has different modules (e.g. 10GBASE-SR for SC, 10GBASE-LR for LC)
 		- Supports specific wavelengths only and must be installed as matched pairs
 		- Ordinary/grey interfaces have one transmit port and one receive port, requiring two fiber strands with each strand a single channel
 		- *Multi-Source Agreement (MSA)* - ensures transceivers are compatible across vendors of switches/routers
