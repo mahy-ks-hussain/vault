@@ -35,3 +35,5 @@ Each hub is a shared access media area. The nodes on the hubs share the availabl
 Switches can replace hubs and bridges, which is needed for GbE. Switches are more granular and support more ports than bridges; each switch has its own collision domain, establishing point-to-point linkage between two nodes (*microsegmentation*). However, collisions can occur in half-duplex mode only if a legacy network card or hub is attached; this collision will only affect that microsegment and not the entire network. Traffic on all switch ports is in the same broadcast domain unless using VLANs.
 
 ![[SwitchOperations.png]]
+
+***

@@ -114,3 +114,5 @@ Dirt/dust/grease in transmission path will reduce or block the transmission, typ
 ### Incorrect Transceivers
 
 Different transceivers use different optical wavelengths and different methods (laser vs LED); the correct fiber type must be used for the cable and patch cord at every end.
+
+***

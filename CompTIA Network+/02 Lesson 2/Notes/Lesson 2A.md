@@ -12,7 +12,7 @@ Data transfer works by varying (i.e. *modulating*) the properties (e.g. amplitud
 Every media type supports a specific frequency (i.e. *media bandwidth*) range. Higher frequencies allow more data transfers per second.
 
 > [!warning]
-> Bandwidth refers to a frequency range measured in **Hertz** (Hz, or cycles per second), but the term is widely used in networking to mean the amount of data that can be transferred in bits per second (bps). Encoding allows a 100 MHz signal to transfer more than 100 Mbps.
+> Bandwidth refers to a frequency range measured in *Hertz* (Hz, or cycles per second), but the term is widely used in networking to mean the amount of data that can be transferred in bits per second (bps). Encoding allows a 100 MHz signal to transfer more than 100 Mbps.
 
 ### Copper Cable
 
@@ -34,7 +34,7 @@ Every media type supports a specific frequency (i.e. *media bandwidth*) range. H
 
 ## Ethernet Standards
 
-**IEEE 802.3** Ethernet standards[^1] describe:
+*IEEE 802.3* Ethernet standards[^1] describe:
 - Media types
 - Access methods
 - Data rates
@@ -97,8 +97,6 @@ Ethernet uses contention-based MAC. All connected nodes are in the same *collisi
 - 10/40 GbE is not deployed often due to the high cost of compatible network adapters and switch transceiver modules
 	- Used primarily where high bandwidth transfer rates are needed (e.g. TV and film)
 
-
-
 ***
 
- [^1 ]: [IEEE 802.3 ETHERNET](https://www.ieee802.org/3/)
+ :[^1 ] [IEEE 802.3 ETHERNET](https://www.ieee802.org/3/)

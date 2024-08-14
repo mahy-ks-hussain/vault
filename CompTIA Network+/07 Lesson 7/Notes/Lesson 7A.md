@@ -57,3 +57,4 @@ In IPv4, the ID/Flags/Fragment Offset IP header fields are used to record the se
 
 In IPv6, routers do not perform fragmentation; the host must use path MTU discovery to work out the MTU supported by each hop and creates IP datagrams to fit the smallest MTU.
 
+***

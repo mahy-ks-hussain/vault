@@ -81,3 +81,5 @@ Switched forward unicast traffic only to the specified port on the destination t
 Power injectors/midspans can be used if an existing switch doesn't support PoE.
 
 The switch will use a detection phase to check if a connected device is PoE-enabled and only enables the needed voltage level, in order to not damaged non-PoE devices. PoE is more efficient than using wall-sock AC adapters and allows management software to control devices (i.e. sleep states and power capping).
+
+***

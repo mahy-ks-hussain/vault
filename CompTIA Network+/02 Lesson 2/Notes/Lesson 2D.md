@@ -113,3 +113,5 @@ IDC formats include:
 In point-to-point WDM topology, transceivers on each end are connected to multiplexer/demultiplexer (mux/demux). 
 
 In ring topology, optical add/drop multiplexers (OADM) can insert or remove signals for a given wavelength.
+
+***

@@ -53,3 +53,5 @@ Layer 2 also has a broadcast domain scope; broadcasts are delivered via the grou
 *Multicasting* allows one host on Internet or private network to send content to other hosts that have identified themselves as interested in receiving that content. Multicast packets are sent to a destination IP/destination MAC in a special range. For layer 2, switches must be able to multicast; otherwise, it will be treated as a broadcast. A host joins a multicast group to receive these packets, typically using *Internet Group Management Protocol (IGMP)* at layer 3.
 
 *Anycasting* is when a group of hosts have the same IP address. A prioritization algorithm is used to select the host is closest (able to receive and process it fastest) to receive the packet. This allows the service behind the IP address to be provisioned more reliably, and allows for load balancing and failover between server hosts sharing the IP address.
+
+***

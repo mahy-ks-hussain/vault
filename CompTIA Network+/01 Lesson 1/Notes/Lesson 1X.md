@@ -22,3 +22,5 @@ Every hex digit equates to a four-digit binary (nibble), and every byte/octet ca
 
 > [!example]
 > The decimal value 255 is FF or 0xFF in hex.
+
+***

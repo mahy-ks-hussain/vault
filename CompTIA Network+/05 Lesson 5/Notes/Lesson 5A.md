@@ -72,3 +72,5 @@ The purpose of subnetting is to create layer 3 broadcast domain segments with fe
 > 
 > Host address range for a /28 network:
 > ![[HostRange28.png]]
+
+***

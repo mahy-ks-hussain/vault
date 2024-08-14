@@ -2,11 +2,11 @@
 
 ## SOHO Routers
 
-→ **Small office/home office (SOHO)**: category of LAN with a small number of hosts using one integrated appliance for local and Internet connectivity.
+→ *Small office/home office (SOHO)*: category of LAN with a small number of hosts using one integrated appliance for local and Internet connectivity.
 
-- **Local area network (LAN)**: network in a single location.
+- *Local area network (LAN)*: network in a single location.
 	- Includes residential networks with few computers, and enterprise networks with hundreds of servers and thousands of workstations
-- **Wide are network (WAN)**: networks in different geographic regions with shared links. SOHO routers primarily forward traffic between the LAN and the WAN.
+- *Wide are network (WAN)*: networks in different geographic regions with shared links. SOHO routers primarily forward traffic between the LAN and the WAN.
 
 ## SOHO Router Functions
 
@@ -72,8 +72,8 @@ ISPs have a tiered hierarchy that governs the extent of dependency on transit ar
 
 There are 2 major organizations that create common protocols for the Internet:
 
-- **Internet Assigned Numbers Authority (IANA)**: allocates IP addresses to regional registries (that then allocate to local registries or ISPs), maintains top-level domain space, currently run by *Internet Corporation for Assigned Names and Numbers (ICANN)*
-- **Internet Engineering Task Force (IETF)**: creates solutions to the needs of the Internet, adopts new standards *(Requests for Comments (RFCs))* that describe network services/protocols/implementation and summarize policies
+- *Internet Assigned Numbers Authority (IANA)*: allocates IP addresses to regional registries (that then allocate to local registries or ISPs), maintains top-level domain space, currently run by *Internet Corporation for Assigned Names and Numbers (ICANN)*
+- *Internet Engineering Task Force (IETF)*: creates solutions to the needs of the Internet, adopts new standards *(Requests for Comments (RFCs))* that describe network services/protocols/implementation and summarize policies
 	- RFCs are never updated; only new RFCs are published when a change is required
 	- Some RFCs are information or experimental, and some are actual standards
 

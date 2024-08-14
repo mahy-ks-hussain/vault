@@ -145,9 +145,9 @@ Generic Routing Encapsulation (GRE) allows a variety of network layer protocols 
 
 ### Common IPv6 Address Prefixes
 
-| Type                   | Prefix               | Leading Hex Characters                                       |
-|:---------------------- |:-------------------- |:------------------------------------------------------------ |
-| Global unicast         | `2000::/3`           | 2, 3                                                         |
+| **Type**               | **Prefix**            | **Leading Hex Characters**                                   |
+|:---------------------- |:--------------------- |:------------------------------------------------------------ |
+| Global unicast         | `2000::/3`           | 2, 3                                                         | 
 | Link local unicast     | `fe80::/10`          | fe80                                                         |
 | Multicast              | `ff00::/8`           | ff                                                           |
 | Multicast (link local) | `ff02::/16`          | ff02::1 (all nodes), ff02::2 (all routers), ff02::1:2 (DHCP) |

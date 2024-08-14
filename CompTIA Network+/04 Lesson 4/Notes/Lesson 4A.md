@@ -87,3 +87,5 @@ Ensure that the results and effects of the fix have fully resolved the problem. 
 ## Document Findings, Actions, and Outcomes
 
 Add complete description of the problem and how it was solved, including findings/actions/outcomes. This information can be used later if a similar issue happens later and can be used to gather statistics on the frequency of a problem. Support case documentation may become very valuable to others and be used as proof of troubleshooting activity for users.
+
+***

@@ -67,3 +67,5 @@ Check that the correct DNS server addresses are configured and can be pinged. If
 ## Multicast Flooding Issues
 
 At layer 2, if a switch is not multicast-aware, it will treat them as broadcasts and flood them across all ports in the broadcast domain; this can consume a lot of bandwidth and causes slowdowns, especially when VLANs don't need to receive it. IGMP snooping (only on multicast-aware switches) can be enabled globally or per-VLAN, allowing the switch to read IGMP messages and determine access port host or VLAN hosts are in a multicast group.
+
+***

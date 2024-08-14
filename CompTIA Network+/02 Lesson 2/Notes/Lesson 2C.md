@@ -68,3 +68,5 @@ Patch cables have identical or different connectors, but must maintain the corre
 Multiple strands in a cable, as well as cable jackets and connectors are color-coded by TIA/EIA 598.
 
 ![[FiberCableColors.png]]
+
+***

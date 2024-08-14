@@ -4,12 +4,12 @@
 
 → when 2+ computer systems, linked with a transmission medium and share at least one protocol, exchange data. 
 
-- **Nodes**: devices that send/receive/forward data
-- **Links**: communication pathways between nodes
+- *Nodes*: devices that send/receive/forward data
+- *Links*: communication pathways between nodes
 
 ## The OSI Model
 
-→ the **Open Systems Interconnection**[^1] model divides network technologies into 7 discrete hardware and software layers.
+→ the *Open Systems Interconnection*[^1] model divides network technologies into 7 discrete hardware and software layers.
 
 ![[OSILayers.png]]
 
@@ -49,28 +49,28 @@ On the receiving node, a message travels up the layer stack, decoding the data's
 
 The medium can be:
 
-- **Cabled**: bounded media, physical conductor between nodes (e.g. fiber optic)
-- **Wireless**: unbounded media, free space between nodes (e.g. microwave)
+- *Cabled*: bounded media, physical conductor between nodes (e.g. fiber optic)
+- *Wireless*: unbounded media, free space between nodes (e.g. microwave)
 
 PHY layer specifies:
 
-- **Physical topology**: layout of nodes and links
-	- Networks are usually divided into **segments**, where all nodes share access, due to physical restrictions of transmission media, performance, or security.
-- **Physical interface**: mechanical specifications of media, such as
+- *Physical topology*: layout of nodes and links
+	- Networks are usually divided into *segments*, where all nodes share access, due to physical restrictions of transmission media, performance, or security.
+- *Physical interface*: mechanical specifications of media, such as
 	- Cable specifications
 	- Connector and pin-out
 	- Radio transceiver specifications
-- **Signaling**: process of sending and receiving encoded data, including
+- *Signaling*: process of sending and receiving encoded data, including
 	- Modulation schemes
 	- Timing and synchronization
 
 PHY layer devices include:
 
-- **Transceiver**: sends and receives signals
-- **Repeater**: amplifies signals to extended maximum distances
-- **Hub**: multiport repeated deployed as central point of connection for nodes
-- **Media converter**: converts one signal type to another
-- **Modem**: handles signal modulation and demodulation (e.g. digital data over analog line)
+- *Transceiver*: sends and receives signals
+- *Repeater*: amplifies signals to extended maximum distances
+- *Hub*: multiport repeated deployed as central point of connection for nodes
+- *Media converter*: converts one signal type to another
+- *Modem*: handles signal modulation and demodulation (e.g. digital data over analog line)
 
 ### OSI Layer 2 - Data Link
 
@@ -84,10 +84,10 @@ The raw bitstream from the physical layer is organized into *frames*, which each
 
 Data link devices include:
 
-- **Network adapter/network interface card (NIC)**: joins host to network media and enables communication by assembling and dissembling frames.
-- **Bridge**: intermediate system that joins physical segments while maintaining performance, has multiple ports that each function as an interface.
-- **Switch**: bridge with many ports, links many nodes together
-- **Wireless access point (AP)**: allows nodes with wireless network cards to communicate, creates bridge between wireless and wired networks
+- *Network adapter/network interface card (NIC)*: joins host to network media and enables communication by assembling and dissembling frames.
+- *Bridge*: intermediate system that joins physical segments while maintaining performance, has multiple ports that each function as an interface.
+- *Switch*: bridge with many ports, links many nodes together
+- *Wireless access point (AP)*: allows nodes with wireless network cards to communicate, creates bridge between wireless and wired networks
 
 ### OSI Layer 3 - Network
 
@@ -99,7 +99,7 @@ The main device used in the network layer is the router.
 
 Network layer packets are forwarded based on the network/logical address, and can be sent through multiple routers until the destination network is reached, where the hardware address is used to deliver the packet to the specific node.
 
-Traffic between networks should be filtered using a firewall to enforce an **access control list (ACL)** of allowed and permitted addresses and traffic types.
+Traffic between networks should be filtered using a firewall to enforce an *access control list (ACL)* of allowed and permitted addresses and traffic types.
 
 ## OSI Layer 4 - Transport
 

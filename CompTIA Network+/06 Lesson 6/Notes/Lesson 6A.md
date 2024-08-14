@@ -72,3 +72,5 @@ Using `ping [ipaddr]`, which can be IPv4 or IPv6, the output will show the Round
 Instead of an IP address, a host name or fully qualified domain name can be used to test name resolution. The switches `-4` and `-6` forces the command to use IPv4 or IPv6 respectively, and `-t` will ping the host until interrupted.
 
 Linux machines send a continuous ping by default, limiting it to 5 pings (the `-c` switch sets the number of packets). Windows machines send four pings; to do continuous pinging on Windows, run `ping -t DST`.
+
+***

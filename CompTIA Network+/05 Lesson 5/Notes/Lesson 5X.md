@@ -7,3 +7,5 @@ Converting binary to decimal (note that rows four and five show that when there 
 Converting decimal to binary:
 
 ![[DecimalToBinary.png]]
+
+***
