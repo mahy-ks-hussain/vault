@@ -20,12 +20,12 @@ A group of network prefixes under the administrative control of a single owner t
 
 Common protocols include:
 
-| **Protocol**                                       | **Type**              | **Class** | **Transport**         |
-|:-------------------------------------------------- |:--------------------- |:--------- |:--------------------- |
-| Routing Information Protocol (RIP)                 | Distance Vector       | IGP       | UDP (port 520 or 521) |
-| Enhanced Interior Gateway Routing Protocol (EIGRP) | Distance Vector/Hyrid | IGP       | Native IP (88)        |
-| Open Shortest Path First (OSPF)                    | Link State            | IGP       | Native IP (89)        |
-| Border Gateway Protocol (BGP)                      | Path Vector           | EGP       | TCP (port 179)        | 
+| **Protocol**                                       | **Type**               | **Class** | **Transport**         |
+|:-------------------------------------------------- |:---------------------- |:--------- |:--------------------- |
+| Routing Information Protocol (RIP)                 | Distance Vector        | IGP       | UDP (port 520 or 521) |
+| Enhanced Interior Gateway Routing Protocol (EIGRP) | Distance Vector/Hybrid | IGP       | Native IP (88)        |
+| Open Shortest Path First (OSPF)                    | Link State             | IGP       | Native IP (89)        |
+| Border Gateway Protocol (BGP)                      | Path Vector            | EGP       | TCP (port 179)        | 
 
 While all modern protocols use classless addressing, legacy classful protocols do not use subnet masks or network prefixes; instead they determine an IPv4 network ID based on the value of the first three bits of the address. Not all protocols support IPv6.
 
@@ -137,7 +137,7 @@ VLSM complements classless addressing by using network prefixes of different len
 > 4. Since the routers use point-to-point links, no more than two addresses will be needed, so the prefix is `/30`.
 > 
 > Final result:
-> 
+
 | **Office**               | **# of IP Addresses Required** | **Mask Bits** | **Actual # of IP Addresses** | **Prefix** | **Subnet**          | **Subnet Mask**   | **Useable Host Address Range** | **Broadcast Address** |
 |:------------------------ |:------------------------------ | ------------- | ---------------------------- |:---------- |:------------------- |:----------------- |:------------------------------ |:--------------------- |
 | Main Office 1 (Router A) | 80                             | 7             | 126                          | `/25`     | `198.51.100.0/25`  | `255.255.255.128`| 1-126                          | 127                   |
@@ -148,6 +148,7 @@ VLSM complements classless addressing by using network prefixes of different len
 | Router A <- -> Router B  | 2                              | 2             | 2                            | `/30`     | `198.51.100.208/30`| `255.255.255.252`| 209-210                        | 211                   |
 | Router A <- -> Router C  | 2                              | 2             | 2                            | `/30`     | `198.51.100.212/30`| `255.255.255.252`| 213-214                        | 215                   |
 | Router B <- -> Router C  | 2                              | 2             | 2                            | `/30`     | `198.51.100.216/30`| `255.255.255.252`| 217-218                        | 219                   |
+
 > All the subnets except for Main Office 2 (30-host) have room for growth.
 > ![[VLSMDesign.png]]
 > ![[VLSMTopology.png]]

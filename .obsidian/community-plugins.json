@@ -26,5 +26,6 @@
   "plugin-reloader",
   "editing-toolbar",
   "callout-suggestions",
-  "tabout"
+  "tabout",
+  "open-in-new-tab"
 ]
