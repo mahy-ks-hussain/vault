@@ -130,3 +130,5 @@ Most outdoor plants have a margin of at least 5 dB, whereas in controlled-enviro
 
 > [!info]
 > dBm (decibel per milliwatt) measures signal strength against a reference value, where 0 dBm is 1 milliwatt. Ethernet transceivers typically have a negative dBm which output less than 1 mw.
+
+***

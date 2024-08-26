@@ -162,3 +162,5 @@ The 000::/8 (first bits are 0000 000) block is reserved for special functions:
 
 - Unspecified address  (`0:0:0:0:0:0:0:0`) - a host that hasn't obtained a valid address, also expressed as ::
 - Loopback address ( `0:0:0:0:0:0:0:1`) - used for testing to have the host send itself a packet, also expressed as ::1
+
+***

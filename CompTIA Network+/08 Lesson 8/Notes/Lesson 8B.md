@@ -41,3 +41,19 @@ Switches that support STP use it by default. Admins should set the priority valu
 | Learning   | No                   | Yes              | The port discovers the topology of the network and builds the MAC table. |
 | Forwarding | Yes                  | Yes              | The port works as normal.                                                |
 | Disabled   | No                   | No               | The has been disabled by the admin.                                      |
+
+The network is converged when all ports are forwarding or blocking; otherwise, no communications can occur. Originally, this made the network unavailable for tens of seconds for configuration changes, but STP is now more likely to implemented as Rapid STP (RSTP), where outages occur for a few seconds or less. In RSTP, blocking/listening/disabled are combined into a single "discarded" state.
+
+## Switching Loop & Broadcast Storm Issues
+
+A *switching loop* is when flooded frames circulate the network perpetually. Broadcast floods (e.g. ARP and DHCP) are received on all ports. Frames can move back and forth perpetually between switches; the switches will see source MACs associated with multiple ports and thus start to clear the MAC table mapping, which causes unicast traffic flooding. A *broadcast storm* will cause network utilization to go to near maximum capacity and the CPU utilization of the switches will jump to more than 80%. A broadcast storm will end up making the switched segments unusable and can quickly consume all bandwidths and crash appliances.
+
+STP should down the port if there is a loop, which will isolate the problem to a specific segment. Physical ports of the disabled interfaces should be checked for looped connections (e.g. patch cable connecting two ports on the same switch, patch cable between two wall ports). The switch should have logs related to MAC flapping.
+
+If there are broadcast storms occurring where STP is enabled, the following should be checked:
+
+- Compatibility of STP versions on all switches
+- Physical configuration of segments using legacy equipment (e.g. hubs)
+- End user networking devices should not be connected as part of a loop (e.g. unmanaged desktop switches, VoIP handsets)
+
+***

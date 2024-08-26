@@ -92,3 +92,5 @@ Modern hybrid topologies include:
 - Hierarchical star-mesh - nodes at the top of the hierarchy can instead be configured in partial/full mesh for redundancy, with switches lower in the hierarchy creating star topologies
 - Star of stars/Snowflake - a central and branch office can be connected in hub-and-spoke, with each site having its own star topology
 - Star with ring - a ring can be used to connect geographically sites that are each implementing a star
+
+***

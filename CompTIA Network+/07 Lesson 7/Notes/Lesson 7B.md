@@ -152,3 +152,5 @@ VLSM complements classless addressing by using network prefixes of different len
 > All the subnets except for Main Office 2 (30-host) have room for growth.
 > ![[VLSMDesign.png]]
 > ![[VLSMTopology.png]]
+
+***
