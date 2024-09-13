@@ -1,4 +1,4 @@
-# Network Services
+# Network Addressing Services
 
 ## Dynamic Host Configuration Protocol
 
