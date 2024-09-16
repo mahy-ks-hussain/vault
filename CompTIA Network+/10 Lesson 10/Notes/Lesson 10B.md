@@ -90,3 +90,5 @@ Reverse DNS querying uses a special domain names by the first three octets of an
 > `4.3.2.1.2.1.f.e.d.c.b.a.d.c.b.0.0.0.0.0.0.0.0.8.b.d.1.0.0.2.ip6.arpa`
 
 Reverse lookup zones are not mandatory and are commonly omitted from DNS servers to prevent hackers from discovering interesting devices by working through the IP address range.
+
+***

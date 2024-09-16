@@ -78,3 +78,5 @@ In stateless mode, a client obtains a network prefix from a Router Advertisement
 In stateful mode, the host can obtain a routable address from a DHCPv6 scope plus any other options. The scope must have a defined network prefix and potential address exclusions that should not be offered. The host must still listen for router advertisements to obtain the network prefix and default gateway. There is no mechanism in DHCPv6 to set the default route.
 
 ![[DHCPv6Stateful.png]]
+
+***
