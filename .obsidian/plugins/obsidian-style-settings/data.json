@@ -9,5 +9,10 @@
   "catppuccin-heading-settings@@ctp-h5": "var(--ctp-peach)",
   "catppuccin-font-styles@@ctp-italic": "var(--ctp-flamingo)",
   "catppuccin-font-styles@@ctp-bold": "var(--ctp-blue)",
-  "catppuccin-heading-settings@@ctp-h1": "var(--ctp-pink)"
+  "catppuccin-heading-settings@@ctp-h1": "var(--ctp-pink)",
+  "anuppuccin-theme-settings@@anuppuccin-theme-dark": "ctp-frappe",
+  "anuppuccin-theme-settings@@anuppuccin-theme-accents": "ctp-accent-lavender",
+  "anuppuccin-theme-settings@@anp-colorful-frame": false,
+  "anuppuccin-theme-settings@@anp-file-icons": true,
+  "anuppuccin-theme-settings@@anp-alt-rainbow-style": "anp-default-rainbow"
 }
