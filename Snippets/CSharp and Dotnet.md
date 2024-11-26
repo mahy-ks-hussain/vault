@@ -1,3 +1,4 @@
+# CSharp and Dotnet
 
 ## Exercism Examples
 
@@ -166,4 +167,49 @@ Generate a number in a range (min is inclusive, max is exclusive):
 
 ```csharp
 return new Random().Next(1, 19);
+```
+
+Tertiary statement: if the length is 0, make an array where all values are 1; otherwise, make an array that converts all the values to integers.
+
+```csharp
+var numOnlyGroups = numOnlyGroupsTemp.Length == 0
+                ? Enumerable.Repeat(1, charOnlyGroups.Length).ToArray()
+                : Array.ConvertAll(numOnlyGroupsTemp, int.Parse);
+```
+
+Replace characters in a string:
+
+```csharp
+foreach (var c in cleaned.Where(char.IsWhiteSpace))
+{
+    cleaned = cleaned.Replace(c, '_');
+}
+```
+
+Omit certain characters from a string:
+
+```csharp
+var omissions = cleaned.ToCharArray();
+omissions = Array.FindAll(
+    omissions,
+    c => (char.IsLetter(c) || Equals(c, '_')) && !char.IsBetween(c, 'α', 'ω'));
+```
+
+Converts a string from kebab case to camel case:
+
+```csharp
+string cleaned;
+if (identifier.Contains('-'))
+    {
+        var parts = identifier.Split('-');
+        parts[0] = parts[0].ToLower();
+        for (var i = 1; i < parts.Length; i++)
+        {
+            parts[i] = parts[i].Length > 1
+                    ? parts[i][.].ToUpper() + parts[i][1..]
+                    : parts[i].ToUpper();
+        }
+
+        cleaned = string.Concat(parts);
+    }
 ```
